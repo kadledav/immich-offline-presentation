@@ -1,0 +1,42 @@
+# Secrets / environment
+.env
+.env.local
+.env.*.local
+
+# Downloaded media (script output)
+downloads/
+*.part
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Windows / Linux misc
+Thumbs.db
+ehthumbs.db
+Desktop.ini
