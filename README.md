@@ -11,16 +11,25 @@ photos to family members who don't have internet at home.
 - Idempotent: re-running resumes interrupted downloads.
 - Pure Python 3 standard library — no `pip install` needed.
 
+Tested against **Immich v2.7.4**. Should work on nearby versions as long
+as `GET /api/albums`, `GET /api/albums/{id}`, and
+`GET /api/assets/{id}/original` are available.
+
 ## Setup
 
 1. In Immich UI: **Account Settings → API Keys → New API Key**, grant
    `album.read` + `asset.read`.
-2. Copy the template and fill in the key:
+2. **Create a `.env` file** next to `download_album.py` by copying (or
+   renaming) `.env.example` to `.env`, then fill in your server URL and
+   API key:
 
    ```sh
    cp .env.example .env
-   # edit .env, set IMMICH_URL and IMMICH_API_KEY
+   # then edit .env and set IMMICH_URL and IMMICH_API_KEY
    ```
+
+   Without a `.env` file in the script directory the script will exit
+   with `Missing IMMICH_URL or IMMICH_API_KEY`.
 
 ## Usage
 
